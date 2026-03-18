@@ -1,0 +1,10 @@
+{
+  "email": "your_email@qq.com",
+  "auth_code": "your_auth_code_here",
+  "target_senders": ["friend@example.com"],
+  "reply_template": "您好，\n\n感谢您的来信，我已收到您的邮件。\n\n如有紧急事项，请通过其他方式联系我。\n\n—— AI 助手代回\n",
+  "imap_server": "imap.qq.com",
+  "smtp_server": "smtp.qq.com",
+  "smtp_port": 465,
+  "check_interval": 60
+}
